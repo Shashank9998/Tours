@@ -1,0 +1,526 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tours&Travels</title>
+        
+    <link rel="stylesheet" href="{% static 'toursandtravels/css/style.css' %}">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a href="" class="logo">
+                <!-- <i class="fas fa-globe-americas"></i> Wander<span>Lust</span> -->
+                <i class="fas fa-leaf"></i> Wander<span>Lust</span>
+            </a>
+
+            <nav class="nav-links">
+                <ul>
+                    <!-- <li><a href="">Home</a></li> -->
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#tours">Tours</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search trips...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <a href="#book" class="btn-book">Book Now</a>
+            </div>
+        </div>
+    </header>
+    <section class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <span class="sub-title">Explore Responsibly</span>
+            <h1>Journey Into the Heart of Nature</h1>
+            <p>Discover untouched trails, majestic mountain ranges, and sustainable wildlife experiences curated for the conscious traveler.</p>
+            
+            <div class="hero-buttons">
+                <a href="#tours" class="btn-primary">Our Eco-Tours</a>
+                <a href="#guide" class="btn-secondary"><i class="fas fa-play-circle"></i> Watch Our Story</a>
+            </div>
+        </div>
+
+        <div class="hero-features">
+            <div class="feature-card">
+                <i class="fas fa-route"></i>
+                <div>
+                    <h4>150+</h4>
+                    <p>Curated Trails</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-leaf"></i>
+                <div>
+                    <h4>100%</h4>
+                    <p>Carbon Neutral</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-users"></i>
+                <div>
+                    <h4>10k+</h4>
+                    <p>Happy Explorers</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="about" class="about-section">
+    <div class="about-container">
+        <div class="about-content">
+            <span class="sub-title">About EcoTrek</span>
+            <h2>Commitment to Sustainable Travel and Exploration</h2>
+            <p>At EcoTrek, we believe in exploring the world while preserving it. We curate immersive, low-impact travel experiences that connect you deeply with nature and local communities. Our mission is to ensure that the beauty of our planet remains untouched for generations to come.</p>
+            
+            <div class="about-features">
+                <div class="about-feature-item">
+                    <i class="fas fa-seedling"></i>
+                    <div>
+                        <h4>Eco-Friendly Practices</h4>
+                        <p>100% of our operations follow strict Leave No Trace guidelines.</p>
+                    </div>
+                </div>
+                <div class="about-feature-item">
+                    <i class="fas fa-handshake"></i>
+                    <div>
+                        <h4>Community Support</h4>
+                        <p>We work directly with indigenous guides and local homestays.</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#story" class="btn-about">Read Our Story</a>
+        </div>
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1050&q=80" alt="Eco-Tourism Travel" class="main-img">
+            <div class="experience-badge">
+                <h4>10+</h4>
+                <p>Years of Eco-Travel</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="blog" class="blog-section">
+    <div class="blog-container">
+        
+        <div class="section-header">
+            <span class="sub-title">Our Journal</span>
+            <h2>Recent Eco-Travel Stories & Tips</h2>
+            <p>Stay updated with our latest sustainable travel guides, conservation news, and off-the-grid adventures.</p>
+        </div>
+
+        <div class="blog-grid">
+            
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mountain Trekking">
+                    <span class="blog-category">Trekking</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="far fa-calendar-alt"></i> March 12, 2026</span>
+                        <span><i class="far fa-user"></i> by Alex Green</span>
+                    </div>
+                    <h3>10 Essential Leave-No-Trace Rules For Mountain Hikes</h3>
+                    <p>Learn how to minimize your environmental footprint while exploring high-altitude trails and alpine meadows safely.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wildlife Safari">
+                    <span class="blog-category">Wildlife</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="far fa-calendar-alt"></i> April 05, 2026</span>
+                        <span><i class="far fa-user"></i> by Sarah Trek</span>
+                    </div>
+                    <h3>Ethical Wildlife Photography: A Complete Guide</h3>
+                    <p>A comprehensive guide on how to observe and photograph wild animals from a safe and responsible distance.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Eco Lodge">
+                    <span class="blog-category">Stay</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="far fa-calendar-alt"></i> April 22, 2026</span>
+                        <span><i class="far fa-user"></i> by EcoTrek Team</span>
+                    </div>
+                    <h3>The Rise of 100% Carbon-Neutral Eco-Lodges</h3>
+                    <p>Explore the innovative luxury properties that are entirely off the grid and powered by renewable resources.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Coastal Cleanup">
+                    <span class="blog-category">Conservation</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="far fa-calendar-alt"></i> May 02, 2026</span>
+                        <span><i class="far fa-user"></i> by Nina Patel</span>
+                    </div>
+                    <h3>Voluntourism: Making a Real Impact on Coastal Cleanups</h3>
+                    <p>Discover how tourists are dedicating a day of their vacation to protect and clean up vulnerable reef and coastal ecosystems.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Destination Guide">
+                    <span class="blog-category">Destinations</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="far fa-calendar-alt"></i> May 08, 2026</span>
+                        <span><i class="far fa-user"></i> by David Eco</span>
+                    </div>
+                    <h3>Top 5 Hidden Eco-Paradises in Southeast Asia</h3>
+                    <p>Escape the crowded resorts and journey into these secluded, locally-run communities and protected parks.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sustainable Gear">
+                    <span class="blog-category">Gear</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="far fa-calendar-alt"></i> May 14, 2026</span>
+                        <span><i class="far fa-user"></i> by Green Gear Team</span>
+                    </div>
+                    <h3>Sustainable Gear Essentials for 2026 Expeditions</h3>
+                    <p>A round-up of the most durable, recycled, and ethical clothing and equipment for eco-conscious hikers.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section id="destinations" class="destinations-section">
+    <div class="destinations-container">
+        
+        <div class="section-header">
+            <span class="sub-title">Explore Our Destinations</span>
+            <h2>Find Your Next Eco-Adventure</h2>
+            <p>From towering, mist-covered mountains to lush rainforests, explore nature without disturbing the delicate balance of the ecosystem.</p>
+        </div>
+
+        <div class="destinations-grid">
+            
+            <div class="dest-card">
+                <div class="dest-img">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Himalayan Trails">
+                    <span class="dest-price">From $799</span>
+                </div>
+                <div class="dest-content">
+                    <div class="dest-info">
+                        <h3>Himalayan Eco-Trails</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Nepal / India</p>
+                    </div>
+                    <div class="dest-details">
+                        <span><i class="far fa-clock"></i> 6 Days</span>
+                        <span><i class="fas fa-hiking"></i> Moderate</span>
+                    </div>
+                    <p class="dest-desc">Trek through sustainable villages and catch sweeping views of the world's most breathtaking peaks.</p>
+                    <a href="#book" class="dest-btn">Book Adventure</a>
+                </div>
+            </div>
+
+            <div class="dest-card">
+                <div class="dest-img">
+                    <img src="https://images.unsplash.com/photo-1546484475-7f7bd55792da?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Amazon Rainforest">
+                    <span class="dest-price">From $1,249</span>
+                </div>
+                <div class="dest-content">
+                    <div class="dest-info">
+                        <h3>Amazon Canopy Reserves</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Brazil</p>
+                    </div>
+                    <div class="dest-details">
+                        <span><i class="far fa-clock"></i> 8 Days</span>
+                        <span><i class="fas fa-hiking"></i> Easy</span>
+                    </div>
+                    <p class="dest-desc">Immerse yourself in the planet's most diverse ecosystem with local indigenous guides.</p>
+                    <a href="#book" class="dest-btn">Book Adventure</a>
+                </div>
+            </div>
+
+            <div class="dest-card">
+                <div class="dest-img">
+                    <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Scandinavian Fjords">
+                    <span class="dest-price">From $949</span>
+                </div>
+                <div class="dest-content">
+                    <div class="dest-info">
+                        <h3>Nordic Forest & Fjords</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Norway</p>
+                    </div>
+                    <div class="dest-details">
+                        <span><i class="far fa-clock"></i> 5 Days</span>
+                        <span><i class="fas fa-hiking"></i> Moderate</span>
+                    </div>
+                    <p class="dest-desc">Experience 100% carbon-neutral exploration across crystal clear glacial waters.</p>
+                    <a href="#book" class="dest-btn">Book Adventure</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="tours" class="tour-section">
+    <div class="tour-container">
+        
+        <div class="section-header">
+            <span class="sub-title">Find Your Tour</span>
+            <h2>Choose How You Want to Travel</h2>
+            <p>Select from a variety of low-impact, curated eco-packages designed to minimize your carbon footprint and maximize your connection to nature.</p>
+        </div>
+
+        <div class="tour-grid">
+            
+            <div class="tour-card">
+                <div class="tour-tag">Wildlife</div>
+                <div class="tour-icon">
+                    <i class="fas fa-paw"></i>
+                </div>
+                <h3>Wildlife Safari</h3>
+                <p>Observe animals in their natural, protected habitats with ethical, non-intrusive guides.</p>
+                <ul class="tour-feature-list">
+                    <li><i class="fas fa-check"></i> Expert Local Naturalist</li>
+                    <li><i class="fas fa-check"></i> Low Emission Transport</li>
+                    <li><i class="fas fa-check"></i> 3 Nights Eco-Lodge</li>
+                </ul>
+                <div class="tour-bottom">
+                    <span class="tour-price">$450</span>
+                    <a href="#book" class="tour-btn">Explore</a>
+                </div>
+            </div>
+
+            <div class="tour-card featured-tour">
+                <div class="tour-tag tag-gold">Featured</div>
+                <div class="tour-icon">
+                    <i class="fas fa-hiking"></i>
+                </div>
+                <h3>Mountain Trekking</h3>
+                <p>Conquer stunning elevations by foot following the 100% Leave No Trace guidelines.</p>
+                <ul class="tour-feature-list">
+                    <li><i class="fas fa-check"></i> Certified Eco-Guides</li>
+                    <li><i class="fas fa-check"></i> Meals & Gear Included</li>
+                    <li><i class="fas fa-check"></i> Carbon-Offset Permit</li>
+                </ul>
+                <div class="tour-bottom">
+                    <span class="tour-price">$680</span>
+                    <a href="#book" class="tour-btn">Explore</a>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <div class="tour-tag">Cultural</div>
+                <div class="tour-icon">
+                    <i class="fas fa-campground"></i>
+                </div>
+                <h3>Indigenous Heritage</h3>
+                <p>Immerse yourself in traditional lifestyles, authentic food, and community-guided trails.</p>
+                <ul class="tour-feature-list">
+                    <li><i class="fas fa-check"></i> Local Homestay</li>
+                    <li><i class="fas fa-check"></i> Direct Community Support</li>
+                    <li><i class="fas fa-check"></i> Cultural Workshops</li>
+                </ul>
+                <div class="tour-bottom">
+                    <span class="tour-price">$390</span>
+                    <a href="#book" class="tour-btn">Explore</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <div class="contact-container">
+        
+        <div class="section-header">
+            <span class="sub-title">Get In Touch</span>
+            <h2>Plan Your Sustainable Journey</h2>
+            <p>Have questions about our eco-tours or need help crafting a custom low-impact itinerary? Drop us a line!</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="info-details">
+                    <h3>Contact Information</h3>
+                    <p>Reach out to our team of travel experts and conservationists.</p>
+                    
+                    <ul class="info-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Our Headquarters</h4>
+                                <p>123 Eco-Park Lane, Green Valley, Nature City</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p>contact@ecotrek.travel</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>+1 (555) 432-6543</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="contact-social">
+                        <h4>Follow Our Conservation</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-block">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Select Tour Type</label>
+                        <select id="subject">
+                            <option>Wildlife Safari</option>
+                            <option>Mountain Trekking</option>
+                            <option>Indigenous Heritage</option>
+                            <option>Custom Itinerary</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="4" placeholder="How can we help your sustainable travel plans?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        
+        <div class="footer-top">
+            
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">
+                    <i class="fas fa-leaf"></i> Eco<span>Trek</span>
+                </a>
+                <p>Exploring the world while preserving it. Curating immersive, low-impact travel experiences for conscious explorers since 2016.</p>
+                <div class="footer-newsletter">
+                    <h4>Subscribe to Our Newsletter</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-angle-right"></i> Home</a></li>
+                    <li><a href="#about"><i class="fas fa-angle-right"></i> About Us</a></li>
+                    <li><a href="#destinations"><i class="fas fa-angle-right"></i> Destinations</a></li>
+                    <li><a href="#tours"><i class="fas fa-angle-right"></i> Eco-Tours</a></li>
+                    <li><a href="#blog"><i class="fas fa-angle-right"></i> Our Journal</a></li>
+                    <li><a href="#contact"><i class="fas fa-angle-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Tour Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="#tours"><i class="fas fa-angle-right"></i> Wildlife Safari</a></li>
+                    <li><a href="#tours"><i class="fas fa-angle-right"></i> Mountain Trekking</a></li>
+                    <li><a href="#tours"><i class="fas fa-angle-right"></i> Indigenous Heritage</a></li>
+                    <li><a href="#tours"><i class="fas fa-angle-right"></i> Coastal Cleanup</a></li>
+                    <li><a href="#tours"><i class="fas fa-angle-right"></i> Carbon Neutral Stays</a></li>
+                    <li><a href="#tours"><i class="fas fa-angle-right"></i> Custom Itineraries</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="far fa-clock"></i>
+                        <div>
+                            <strong>Monday - Friday:</strong>
+                            <p>08:00 AM - 06:00 PM</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="far fa-calendar-check"></i>
+                        <div>
+                            <strong>Saturday:</strong>
+                            <p>09:00 AM - 01:00 PM</p>
+                        </div>
+                    </li>
+                    <li class="cert-info">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <strong>100% Certified</strong>
+                            <p>Carbon Neutral Operations</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 EcoTrek. Designed with <i class="fas fa-heart" style="color: #d4a373;"></i> for the conscious traveler.</p>
+            <ul class="footer-bottom-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Sitemap</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
